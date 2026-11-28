@@ -68,3 +68,21 @@ let evenNumbers = [];
 evenNumbers.sort((a, b) => a - b);
 
 console.log(evenNumbers)
+
+// Create an object called 'me' with the properties of first name, last name, age, favourite colour, dream car
+
+let me = {
+    firstName: "Clyde",
+    lastName: "Davids",
+    age: 25,
+    favouriteColour: "Purple",
+    dreamCar: "Mitsubishi",
+}
+
+// Create and add a new property and value of 'favourite food' to the object
+
+me ["favouriteFood"] = "Pizza";
+
+// Delete the age property from the object
+
+delete me.age;
